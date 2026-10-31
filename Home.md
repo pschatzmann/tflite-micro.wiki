@@ -3,3 +3,4 @@
 - [Supported Platforms](Supported-Platforms)
 - [ESP32: this library vs the core's built-in TFLM](ESP32)
 - [Generating the Library](Generating-the-Library): layout, regenerating from upstream, testing
+- [Other Arduino Libraries](Other-Arduino-Libraries): existing TFLM libraries for Arduino and how they compare
